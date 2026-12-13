@@ -22,5 +22,5 @@ What works (from channel stats): the octopus episode (2026-11-08) got ~7x the vi
    - Keep captions under ~60 characters.
 4. `python3 tools/make_episode.py episodes/YYYY-MM-DD.json` → writes `videos/YYYY-MM-DD.mp4` and a preview sheet, and prints `cover_ms` (the middle of the end card). Look at the preview sheet; fix overlaps or wrong text before going on.
 5. Commit both files and push to `main`.
-6. Public video URL: `https://raw.githubusercontent.com/botikagaming201308-png/fizzo-facts/main/videos/YYYY-MM-DD.mp4`
+6. Public video URL: `https://raw.githubusercontent.com/kakaos-dev/fizzo-facts/main/videos/YYYY-MM-DD.mp4`
 7. Schedule it with Metricool `createScheduledPost`: blogId `7916703`, 17:00 Europe/Budapest on the publish day, provider `youtube`, `youtubeData`: type `short`, privacy `public`, `madeForKids` false, category `ENTERTAINMENT`, the episode's title and tags; `text` = the episode's description; media = the raw URL above; `videoCoverMilliseconds` = the printed `cover_ms`; autoPublish true. (If Metricool rejects the cover field, schedule again without it; the end card still makes the last frame a good cover.) Before scheduling, call `getScheduledPosts` for that day and skip if a post is already there.
