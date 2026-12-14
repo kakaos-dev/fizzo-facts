@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-15",
+  "title": "A giraffe's neck has only 7 BONES?! 🦒 #shorts",
+  "cover": "A giraffe neck has only 7 BONES... like YOU?!",
+  "description": "Gizmo Jr. says he knows every animal fact… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "giraffe", "hummingbird", "hippo", "animals"],
+  "facts_checked": [
+    "Giraffes have seven neck vertebrae, the standard number shared by most mammals, including humans; each bone is just very long (National Geographic, 2015).",
+    "Hummingbirds can hover and are the only known birds that can fly backwards (Discover Magazine, 2012).",
+    "Hippos wag their tails rapidly while pooping, scattering ('muck-spreading' / dung showering) their poop around (Denver Zoo; San Diego Zoo Wildlife Alliance)."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "My brain has EVERY animal fact. ALL of them.", "phonemes": "maɪ bɹˈeɪn hæz ˈɛvɹi ˈænəməl fˈækt. ˈɔːl ʌv ðˈɛm.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "A GIRAFFE neck has only SEVEN bones!", "phonemes": "ɐ ʤɚɹˈæf nˈɛk hæz ˈoʊnli sˈɛvən bˈoʊnz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Only SEVEN?! For THAT long neck?!", "phonemes": "ˈoʊnli sˈɛvən?! fɔːɹ ðˈæt lˈɔːŋ nˈɛk?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "Same as YOUR neck! Theirs are just HUGE!", "phonemes": "sˈeɪm æz jʊɹ nˈɛk! ðˈɛɹz ɑːɹ ʤˈʌst hjˈuːʤ!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "Next. HUMMINGBIRDS can fly BACKWARDS!", "phonemes": "nˈɛkst. hˈʌmɪŋbɜːɹdz kæn flˈaɪ bˈækwɚdz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "BACKWARDS?! Birds can't do THAT!", "phonemes": "bˈækwɚdz?! bˈɜːɹdz kˈænt dˈuː ðˈæt!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "They're the ONLY birds that can! ZOOM!", "phonemes": "ðɛɹ ðɪ ˈoʊnli bˈɜːɹdz ðæt kˈæn! zˈuːm!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Fine. But POOP is just BORING.", "phonemes": "fˈaɪn. bˌʌt pˈuːp ɪz ʤˈʌst bˈɔːɹɪŋ.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "HIPPOS wag their tail and SPRAY it everywhere!", "phonemes": "hˈɪpoʊz wˈæɡ ðɛɹ tˈeɪl ænd spɹˈeɪ ɪt ˈɛvɹiwɛɹ!", "gizmo_mood": "smug", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Seven bones... backward birds... POOP SPRAY... ERROR.", "phonemes": "sˈɛvən bˈoʊnz... bˈækwɚd bˈɜːɹdz... pˈuːp spɹˈeɪ... ˈɛɹə.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo needs an UMBRELLA.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ nˈiːdz ɐn ʌmbɹˈɛlə.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
