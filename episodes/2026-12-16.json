@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-16",
+  "title": "Frogs use their EYEBALLS to swallow?! 🐸 #shorts",
+  "cover": "Frogs use their EYEBALLS to SWALLOW?!",
+  "description": "Gizmo Jr. thinks eating is easy… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "frog", "elephant", "pearlfish", "sea cucumber", "animals"],
+  "facts_checked": [
+    "Frogs pull their eyeballs down into the roof of the mouth when they swallow, which helps push food toward the throat (northern leopard frog study, 2004; Discover Magazine, Mental Floss, 2015).",
+    "Elephants can't jump; their leg bones point straight down to carry their huge weight (Smithsonian, 2016; Live Science).",
+    "Pearlfish live inside sea cucumbers, slipping in through the sea cucumber's bottom (anus) (National Geographic, 2016; Smithsonian Ocean)."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "Eating is EASY. I know EVERYTHING about it.", "phonemes": "ˈiːɾɪŋ ɪz ˈiːzi. aɪ nˈoʊ ˈɛvɹiθɪŋ ɐbˌaʊt ɪt.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "FROGS use their EYEBALLS to swallow!", "phonemes": "fɹˈɑːɡz jˈuːz ðɛɹ ˈaɪbɔːlz tə swˈɑːloʊ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Their EYEBALLS?! That's GROSS!", "phonemes": "ðɛɹ ˈaɪbɔːlz?! ðæts ɡɹˈoʊs!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "They PUSH them down to shove food in! GULP!", "phonemes": "ðeɪ pˈʊʃ ðɛm dˈaʊn tə ʃˈʌv fˈuːd ɪn! ɡˈʌlp!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "Next. ELEPHANTS can't JUMP. At ALL!", "phonemes": "nˈɛkst. ˈɛləfənts kˈænt ʤˈʌmp. æt ˈɔːl!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Not even a TINY hop?!", "phonemes": "nˈɑːt ˈiːvən ɐ tˈaɪni hˈɑːp?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "NOPE! Their legs are built for HEAVY lifting!", "phonemes": "nˈoʊp! ðɛɹ lˈɛɡz ɑːɹ bˈɪlt fɔːɹ hˈɛvi lˈɪftɪŋ!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Fine. But FISH live in WATER. Easy.", "phonemes": "fˈaɪn. bˌʌt fˈɪʃ lˈɪv ɪn wˈɔːɾɚ. ˈiːzi.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "PEARLFISH live inside a sea cucumber's BUTT!", "phonemes": "pˈɜːɹlfɪʃ lˈɪv ɪnsˈaɪd ɐ sˈiː kjˈuːkʌmbɚz bˈʌt!", "gizmo_mood": "smug", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Eyeball gulps... no jumps... BUTT FISH... ERROR.", "phonemes": "ˈaɪbɔːl ɡˈʌlps... nˈoʊ ʤˈʌmps... bˈʌt fˈɪʃ... ˈɛɹə.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo needs a NAP.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ nˈiːdz ɐ nˈæp.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
