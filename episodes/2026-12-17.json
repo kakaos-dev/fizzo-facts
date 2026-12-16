@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-17",
+  "title": "Seahorse DADS give birth?! 🐴 #shorts",
+  "cover": "Seahorse DADS give BIRTH?!",
+  "description": "Gizmo Jr. thinks he knows how babies work… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "seahorse", "platypus", "herring", "fish", "animals"],
+  "facts_checked": [
+    "Male seahorses get pregnant: the female puts her eggs into the male's brood pouch, and he carries them and gives birth to the babies (fry) (The Conversation, 2022; BBC Discover Wildlife).",
+    "Platypuses glow green-blue (cyan) under ultraviolet light; their fur is biofluorescent (Mammalia, 2020; ScienceDaily; Live Science).",
+    "Herring make 'Fast Repetitive Tick' sounds by releasing bubbles from their bottom (anal duct region); scientists think it may help them communicate, e.g. keep schools together at night (Proc. R. Soc. B, 2004; Discover Magazine)."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "I know EVERYTHING about animal families.", "phonemes": "aɪ nˈoʊ ˈɛvɹiθɪŋ ɐbˌaʊt ˈænəməl fˈæmᵊliz.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "SEAHORSE DADS get pregnant and give BIRTH!", "phonemes": "sˈiːhɔːɹs dˈædz ɡɛt pɹˈɛɡnənt ænd ɡˈɪv bˈɜːɹθ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "The DADS?! That's not how it WORKS!", "phonemes": "ðə dˈædz?! ðæts nˈɑːt hˈaʊ ɪt wˈɜːɹks!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "Mom puts the eggs in Dad's POUCH. POP! Babies!", "phonemes": "mˈɑːm pˈʊts ðə ˈɛɡz ɪn dˈædz pˈaʊʧ. pˈɑːp! bˈeɪbiz!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "Next. PLATYPUSES GLOW under UV light!", "phonemes": "nˈɛkst. plˈæɾɪpʊsᵻz ɡlˈoʊ ˌʌndɚ jˌuːvˈiː lˈaɪt!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Like a NIGHT LIGHT?!", "phonemes": "lˈaɪk ɐ nˈaɪt lˈaɪt?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "YEP! Their fur shines GREEN and BLUE!", "phonemes": "jˈɛp! ðɛɹ fˈɜːɹ ʃˈaɪnz ɡɹˈiːn ænd blˈuː!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Fine. But FISH talk with their MOUTHS.", "phonemes": "fˈaɪn. bˌʌt fˈɪʃ tˈɔːk wɪð ðɛɹ mˈaʊθs.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "HERRING may chat with BUTT BUBBLES! TOOT!", "phonemes": "hˈɛɹɪŋ meɪ ʧˈæt wɪð bˈʌt bˈʌbᵊlz! tˈuːt!", "gizmo_mood": "smug", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Dad babies... GLOW fur... TOOT talk... ERROR.", "phonemes": "dˈæd bˈeɪbiz... ɡlˈoʊ fˈɜːɹ... tˈuːt tˈɔːk... ˈɛɹə.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo needs a REBOOT.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ nˈiːdz ɐ ɹˈiːbuːt.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
