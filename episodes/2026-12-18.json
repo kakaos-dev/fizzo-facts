@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-18",
+  "title": "A narwhal's horn is a TOOTH?! 🦷 #shorts",
+  "cover": "A narwhal's horn is a TOOTH?!",
+  "description": "Gizmo Jr. thinks he has the sharpest facts in the sea… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "narwhal", "cats", "dung beetle", "milky way", "animals"],
+  "facts_checked": [
+    "A narwhal's 'horn' is a tusk: a giant canine tooth (the upper-left one) that grows out through the upper lip in a spiral; mostly males have one (Smithsonian; BBC Discover Wildlife, 2026).",
+    "Cats cannot taste sweet things: their sweet-taste receptor gene (Tas1r2) is broken, a pseudogene (PLoS Genetics, 2005; Scientific American).",
+    "Dung beetles (Scarabaeus satyrus) can use the glow of the Milky Way to roll their dung balls in a straight line at night (Current Biology, 2013; Science News)."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "I have the SHARPEST facts in the ocean.", "phonemes": "aɪ hˈæv ðə ʃˈɑːɹpəst fˈækts ɪn ðə ˈoʊʃən.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "A NARWHAL'S horn is a giant TOOTH!", "phonemes": "ɐ nˈɑːɹwəlz hˈɔːɹn ɪz ɐ ʤˈaɪənt tˈuːθ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "A TOOTH?! Growing out of its FACE?!", "phonemes": "ɐ tˈuːθ?! ɡɹˈoʊɪŋ ˈaʊt ʌv ɪts fˈeɪs?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "It pokes right through its LIP and SPIRALS!", "phonemes": "ɪt pˈoʊks ɹˈaɪt θɹˈuː ɪts lˈɪp ænd spˈaɪɹəlz!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "Next. CATS can't taste SWEET things!", "phonemes": "nˈɛkst. kˈæts kˈænt tˈeɪst swˈiːt θˈɪŋz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "No CAKE?! No CANDY?!", "phonemes": "nˈoʊ kˈeɪk?! nˈoʊ kˈændi?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "NOPE! Their sweet taste gene is BROKEN!", "phonemes": "nˈoʊp! ðɛɹ swˈiːt tˈeɪst ʤˈiːn ɪz bɹˈoʊkən!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Fine. But BUGS can't read the STARS.", "phonemes": "fˈaɪn. bˌʌt bˈʌɡz kˈænt ɹˈiːd ðə stˈɑːɹz.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "DUNG BEETLES roll POOP using the MILKY WAY!", "phonemes": "dˈʌŋ bˈiːɾᵊlz ɹˈoʊl pˈuːp jˈuːzɪŋ ðə mˈɪlki wˈeɪ!", "gizmo_mood": "smug", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Tooth horn... no sweets... star POOP... ERROR.", "phonemes": "tˈuːθ hˈɔːɹn... nˈoʊ swˈiːts... stˈɑːɹ pˈuːp... ˈɛɹə.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo is out of BATTERY.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ ɪz ˈaʊt ʌv bˈæɾɚi.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
