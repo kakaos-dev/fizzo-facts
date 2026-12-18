@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-19",
+  "title": "Starfish eat with their STOMACH outside?! 🤢 #shorts",
+  "cover": "Starfish eat with their STOMACH OUTSIDE?!",
+  "description": "Gizmo Jr. says he knows how every animal eats, smells and remembers… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "starfish", "sea star", "snakes", "crows", "animals"],
+  "facts_checked": [
+    "Many (carnivorous) sea stars push their stomach out of their body, turned inside-out, wrap it around their prey and start digesting it outside the body (WSU Ask Dr. Universe, 2022; Western Australian Museum).",
+    "Snakes 'smell' with their tongues: the flicking forked tongue collects scent chemicals from the air and ground and brings them into the mouth, to the Jacobson's (vomeronasal) organ in the roof of the mouth (The Conversation, 2014; Live Science).",
+    "Crows recognize and remember individual human faces for years; in John Marzluff's University of Washington mask study they scolded the masked 'dangerous' person, and other crows that likely never saw the original event joined in (National Wildlife Federation, 2012)."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "I know how EVERY animal eats. EVERY one.", "phonemes": "aɪ nˈoʊ hˌaʊ ˈɛvɹi ˈænəməl ˈiːts. ˈɛvɹi wˈʌn.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "STARFISH push their STOMACH out of their body!", "phonemes": "stˈɑːɹfɪʃ pˈʊʃ ðɛɹ stˈʌmək ˈaʊt ʌv ðɛɹ bˈɑːdi!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Their STOMACH?! On the OUTSIDE?!", "phonemes": "ðɛɹ stˈʌmək?! ˈɑːn ðə ˈaʊtsˈaɪd?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "It wraps the food and eats it. EWW!", "phonemes": "ɪt ɹˈæps ðə fˈuːd ænd ˈiːts ɪt. ˈiːuː!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. SNAKES smell with their TONGUE!", "phonemes": "nˈɛkst. snˈeɪks smˈɛl wɪð ðɛɹ tˈʌŋ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "A TONGUE NOSE?! That's not REAL!", "phonemes": "ɐ tˈʌŋ nˈoʊz?! ðæts nˈɑːt ɹˈiːl!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "Every FLICK grabs smells from the AIR!", "phonemes": "ˈɛvɹi flˈɪk ɡɹˈæbz smˈɛlz fɹʌm ðɪ ˈɛɹ!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Fine. But BIRDS forget FACES.", "phonemes": "fˈaɪn. bˌʌt bˈɜːɹdz fɚɡˈɛt fˈeɪsᵻz.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "CROWS remember your FACE for YEARS!", "phonemes": "kɹˈoʊz ɹᵻmˈɛmbɚ jʊɹ fˈeɪs fɔːɹ jˈɪɹz!", "gizmo_mood": "smug", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Belly out... tongue nose... crow spies... ERROR.", "phonemes": "bˈɛli ˈaʊt... tˈʌŋ nˈoʊz... kɹˈoʊ spˈaɪz... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Don't tell the CROWS about Gizmo.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! dˈoʊnt tˈɛl ðə kɹˈoʊz ɐbˈaʊt ɡˈɪzmoʊ.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
