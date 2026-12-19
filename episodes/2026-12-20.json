@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-20",
+  "title": "This fish fights sharks with SNOT?! 🤢 #shorts",
+  "cover": "This fish fights SHARKS with SLIME?!",
+  "description": "Gizmo Jr. says no animal can beat a shark… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "hagfish", "slime", "sloth", "penguins", "animals"],
+  "facts_checked": [
+    "When a predator such as a shark bites a hagfish, the hagfish releases a quick-setting slime that fills the attacker's mouth and gills in less than half a second, making it gag and let go (National Geographic, 2011; University of Illinois Grainger Engineering, 2019).",
+    "Blue-green algae grow in sloths' fur, and the green tint helps sloths blend in with the leaves (Smithsonian's National Zoo, 2019; Atlas Obscura, 2013).",
+    "Gentoo penguins build their nests out of pebbles and often steal pebbles from their neighbors' nests (BBC Discover Wildlife, 2025; Snopes; Oceana). The 'pebble proposal' story is exaggerated, so it is not used."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "NOTHING can beat a SHARK. Nothing!", "phonemes": "nˈʌθɪŋ kæn bˈiːt ɐ ʃˈɑːɹk. nˈʌθɪŋ!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "The HAGFISH fills its mouth with SLIME!", "phonemes": "ðə hˈæɡfɪʃ fˈɪlz ɪts mˈaʊθ wɪð slˈaɪm!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "SLIME?! Like giant SNOT?!", "phonemes": "slˈaɪm?! lˈaɪk ʤˈaɪənt snˈɑːt?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "The shark GAGS and lets go. BLEH!", "phonemes": "ðə ʃˈɑːɹk ɡˈæɡz ænd lˈɛts ɡˈoʊ. blˈɛ!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. SLOTHS grow ALGAE in their FUR!", "phonemes": "nˈɛkst. slˈɔːθs ɡɹˈoʊ ˈælʤi ɪn ðɛɹ fˈɜːɹ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "A FURRY GARDEN?! Impossible!", "phonemes": "ɐ fˈɜːɹi ɡˈɑːɹdən?! ɪmpˈɑːsəbəl!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "The GREEN helps them hide in the LEAVES!", "phonemes": "ðə ɡɹˈiːn hˈɛlps ðɛm hˈaɪd ɪn ðə lˈiːvz!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Fine. But PENGUINS are very POLITE.", "phonemes": "fˈaɪn. bˌʌt pˈɛŋɡwɪnz ɑːɹ vˈɛɹi pəlˈaɪt.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Penguins STEAL PEBBLES from their NEIGHBORS!", "phonemes": "pˈɛŋɡwɪnz stˈiːl pˈɛbəlz fɹʌm ðɛɹ nˈeɪbɚz!", "gizmo_mood": "smug", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Snot fish... green fur... rock thieves... ERROR.", "phonemes": "snˈɑːt fˈɪʃ... ɡɹˈiːn fˈɜːɹ... ɹˈɑːk θˈiːvz... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo needs a SLIME bath.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ nˈiːdz ɐ slˈaɪm bˈæθ.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
