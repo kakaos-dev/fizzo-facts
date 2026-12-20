@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-21",
+  "title": "Reindeer eyes turn BLUE in winter?! 🦌 #shorts",
+  "cover": "Reindeer EYES turn BLUE in WINTER?!",
+  "description": "Gizmo Jr. says his eyes are perfect and never change… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #reindeer #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "reindeer", "caterpillar", "squirrels", "animals", "winter"],
+  "facts_checked": [
+    "Arctic reindeer eyes are golden in summer and turn deep blue in winter: the reflective layer behind the retina (tapetum lucidum) changes, which helps them see in the long winter twilight (National Geographic, 2013; UCL, 2022; Proc. R. Soc. B, 2013, Glen Jeffery's team). The exact mechanism is still a hypothesis, so it is not explained in the video.",
+    "Silver-spotted skipper caterpillars shoot their poop pellets far away from themselves; in experiments, waste near a caterpillar drew predatory wasps, so flinging it away helps them hide (Science News, 2003; Science News Explores, 2003; Weiss, Ecology Letters 2003). Distances differ between sources, so no number is used.",
+    "Squirrels bury nuts and acorns but do not dig up all of them; some of the leftover buried acorns sprout and grow into new oak trees (Smithsonian Science Education Center, 2016; Farmers' Almanac, 2026; NPR, 2003). Squirrels have good memories, so the video does not say they 'forget'."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "My EYES never change. I'm PERFECT.", "phonemes": "maɪ ˈaɪz nˈɛvɚ ʧˈeɪnʤ. aɪm pˈɜːɹfɪkt.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "REINDEER eyes turn BLUE in winter!", "phonemes": "ɹˈeɪndɪɹ ˈaɪz tˈɜːɹn blˈuː ɪn wˈɪntɚ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "BLUE?! Like a MAGIC spell?!", "phonemes": "blˈuː?! lˈaɪk ɐ mˈæʤɪk spˈɛl?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "GOLD in summer, BLUE to see in the DARK!", "phonemes": "ɡˈoʊld ɪn sˈʌmɚ, blˈuː tə sˈiː ɪn ðə dˈɑːɹk!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "Next. Some CATERPILLARS shoot their POOP!", "phonemes": "nˈɛkst. sˌʌm kˈæɾɚpɪlɚz ʃˈuːt ðɛɹ pˈuːp!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "POOP CANNONS?! Disgusting!", "phonemes": "pˈuːp kˈænənz?! dɪsɡˈʌstɪŋ!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "They fling it FAR so WASPS can't find them!", "phonemes": "ðeɪ flˈɪŋ ɪt fˈɑːɹ sˌoʊ wˈɑːsps kˈænt fˈaɪnd ðɛm!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Fine. But SQUIRRELS are terrible GARDENERS.", "phonemes": "fˈaɪn. bˌʌt skwˈɜːɹəlz ɑːɹ tˈɛɹəbəl ɡˈɑːɹdənɚz.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "They bury NUTS... and some grow into TREES!", "phonemes": "ðeɪ bˈɛɹi nˈʌts... ænd sˌʌm ɡɹˈoʊ ˈɪntu tɹˈiːz!", "gizmo_mood": "smug", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Blue eyes... poop cannons... nut trees... ERROR.", "phonemes": "blˈuː ˈaɪz... pˈuːp kˈænənz... nˈʌt tɹˈiːz... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo's eyes just went RED.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊz ˈaɪz ʤˈʌst wˈɛnt ɹˈɛd.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
