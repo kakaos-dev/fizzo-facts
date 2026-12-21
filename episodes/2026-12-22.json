@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22",
+  "title": "Geckos LICK their own EYEBALLS?! 🦎 #shorts",
+  "cover": "Geckos LICK their own EYEBALLS?!",
+  "description": "Gizmo Jr. says nobody cleans their glasses better than him… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #gecko #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "gecko", "penguins", "archerfish", "animals", "space"],
+  "facts_checked": [
+    "Many geckos can't blink (most have no movable eyelids), so they lick their own eyes to keep them clean and moist (National Geographic Kids; Reptiles Magazine, 2017). Some geckos do have eyelids, so the video says 'many'.",
+    "Penguin poop (guano) stains at Adelie penguin colonies in Antarctica show up in satellite images, and scientists have used Landsat images to find dozens of previously unknown colonies (NASA Earth Observatory, 2017 and 2026).",
+    "Archerfish shoot jets of water from their mouths to knock insects off leaves above the water, then eat them (Scientific American; BBC Discover Wildlife, 2025). Range figures differ, so no number is used."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "NOBODY cleans their GLASSES like me.", "phonemes": "nˈoʊbɑːdi klˈiːnz ðɛɹ ɡlˈæsᵻz lˈaɪk mˈiː.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "GECKOS lick their own EYEBALLS!", "phonemes": "ɡˈɛkoʊz lˈɪk ðɛɹ ˈoʊn ˈaɪbɔːlz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "With their TONGUE?! EWWW!", "phonemes": "wɪð ðɛɹ tˈʌŋ?! ˈiːuː!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "Many can't BLINK, so they LICK them clean!", "phonemes": "mˈɛni kˈænt blˈɪŋk, sˌoʊ ðeɪ lˈɪk ðɛm klˈiːn!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. You can see PENGUIN POOP from SPACE!", "phonemes": "nˈɛkst. juː kæn sˈiː pˈɛŋɡwɪn pˈuːp fɹʌm spˈeɪs!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "SPACE POOP?! Impossible!", "phonemes": "spˈeɪs pˈuːp?! ɪmpˈɑːsəbəl!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "SATELLITES spot the stains and find COLONIES!", "phonemes": "sˈæɾəlˌaɪts spˈɑːt ðə stˈeɪnz ænd fˈaɪnd kˈɑːləniz!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Fine. But bugs on LEAVES are safe from FISH.", "phonemes": "fˈaɪn. bˌʌt bˈʌɡz ɑːn lˈiːvz ɑːɹ sˈeɪf fɹʌm fˈɪʃ.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "ARCHERFISH spit WATER and knock them DOWN!", "phonemes": "ˈɑːɹʧɚfˌɪʃ spˈɪt wˈɔːɾɚ ænd nˈɑːk ðɛm dˈaʊn!", "gizmo_mood": "smug", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Eye licks... space poop... spit fish... ERROR.", "phonemes": "ˈaɪ lˈɪks... spˈeɪs pˈuːp... spˈɪt fˈɪʃ... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo is LICKING his glasses.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ ɪz lˈɪkɪŋ hɪz ɡlˈæsᵻz.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
