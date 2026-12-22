@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-23",
+  "title": "This frog is SEE-THROUGH?! 🐸 #shorts",
+  "cover": "You can see INSIDE this FROG?!",
+  "description": "Gizmo Jr. says nobody can hide like him… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #glassfrog #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "glass frog", "tardigrade", "water bear", "koala", "animals", "space"],
+  "facts_checked": [
+    "Glass frogs are see-through: when they rest, their skin and muscles become transparent and you can see their bones and organs, even the beating heart; while asleep they hide nearly 90% of their red blood cells in their liver to become more transparent (Science, Dec 2022; Duke Pratt School of Engineering; NPR, 2022).",
+    "Tardigrades (water bears), tiny animals, survived exposure to the vacuum of open space on ESA's Foton-M3 mission in September 2007, the first animals known to do so (ESA, 2008; National Geographic, 2008). Many died when also exposed to full solar UV, so the video only says they survived space, with no numbers.",
+    "Koala joeys eat 'pap', a special soft poop from their mother, which carries live gut microbes that help them switch from milk to digesting eucalyptus leaves (Australian Geographic, 2022; National Geographic, 2025; PBS NOVA, 2015). Sources say pap differs from normal droppings, so the video says 'special poop'."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "NOBODY hides better than me. I'm a NINJA!", "phonemes": "nˈoʊbɑːdi hˈaɪdz bˈɛɾɚ ðæn mˈiː. aɪm ɐ nˈɪnʤə!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "GLASS FROGS are SEE-THROUGH!", "phonemes": "ɡlˈæs fɹˈɑːɡz ɑːɹ sˈiːθɹˌuː!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "I can see its HEART?! WHAT?!", "phonemes": "aɪ kæn sˈiː ɪts hˈɑːɹt?! wˈʌt?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "Asleep, they hide most BLOOD in their LIVER!", "phonemes": "ɐslˈiːp, ðeɪ hˈaɪd mˈoʊst blˈʌd ɪn ðɛɹ lˈɪvɚ!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. Tiny WATER BEARS survived OUTER SPACE!", "phonemes": "nˈɛkst. tˈaɪni wˈɔːɾɚ bˈɛɹz sɚvˈaɪvd ˈaʊɾɚ spˈeɪs!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Bears in SPACE?! With NO suit?!", "phonemes": "bˈɛɹz ɪn spˈeɪs?! wɪð nˈoʊ sˈuːt?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "gizmo", "caption": "Fine. But NO baby eats POOP.", "phonemes": "fˈaɪn. bˌʌt nˈoʊ bˈeɪbi ˈiːts pˈuːp.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Baby KOALAS eat mom's special POOP!", "phonemes": "bˈeɪbi koʊˈɑːləz ˈiːt mˈɑːmz spˈɛʃəl pˈuːp!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "It gives them GOOD GERMS to eat LEAVES!", "phonemes": "ɪt ɡˈɪvz ðɛm ɡˈʊd ʤˈɜːmz tə ˈiːt lˈiːvz!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Glass frogs... space bears... poop snacks... ERROR.", "phonemes": "ɡlˈæs fɹˈɑːɡz... spˈeɪs bˈɛɹz... pˈuːp snˈæks... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo is hiding... BADLY.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ ɪz hˈaɪdɪŋ... bˈædli.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
