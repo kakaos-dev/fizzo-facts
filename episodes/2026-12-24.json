@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-24",
+  "title": "Elephants LISTEN with their FEET?! 🐘 #shorts",
+  "cover": "Elephants LISTEN with their FEET?!",
+  "description": "Gizmo Jr. says his hearing is perfect… wrong again. 🤖\nFizzo brought three animal facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #elephants #shorts",
+  "tags": ["fun facts", "did you know", "robot", "animation", "shorts", "elephant", "snail", "caterpillar", "swallowtail", "animals", "camouflage"],
+  "facts_checked": [
+    "Elephants can pick up low rumbles (seismic vibrations) travelling through the ground with their feet (and trunk); researchers describe it as 'listening with their feet', though it works through touch-sensitive nerve endings and bone conduction rather than ordinary hearing (Stanford Medicine, 2007, Caitlin O'Connell-Rodwell; National Wildlife Federation, 2005; KQED, 2018/2025). The video says they 'feel' rumbles, with no distances.",
+    "Snails have thousands of microscopic teeth on a tongue-like ribbon called a radula (Natural History Museum of Los Angeles County, 2026; NPR Krulwich Wonders, 2013; Mental Floss, 2018/2023). Counts differ between species and sources, so the video only says 'thousands'.",
+    "Young giant swallowtail caterpillars look like bird droppings (black, brown and white), a disguise that helps them hide from birds (Smithsonian Magazine; Scientific American; Clemson Extension HGIC, 2022; National Geographic, 2015 on other poop-mimic caterpillars). A manatee-farts-for-buoyancy fact was considered and dropped because Save the Manatee Club (2025) calls it a myth."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "My HEARING is PERFECT. I hear EVERYTHING!", "phonemes": "mˈaɪ hˈɪɹɪŋ ɪz pˈɜːfɪkt. aɪ hˈɪɹ ˈɛvɹiθˌɪŋ!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "ELEPHANTS can listen with their FEET!", "phonemes": "ˈɛləfənts kæn lˈɪsən wɪð ðɛɹ fˈiːt!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "With their FEET?! Where are the EARS?!", "phonemes": "wɪð ðɛɹ fˈiːt?! wˈɛɹ ɑːɹ ðə ˈɪɹz?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "They FEEL far-away RUMBLES in the GROUND!", "phonemes": "ðeɪ fˈiːl fˈɑːɹɐwˌeɪ ɹˈʌmbəlz ɪn ðə ɡɹˈaʊnd!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. SNAILS have THOUSANDS of tiny TEETH!", "phonemes": "nˈɛkst. snˈeɪlz hæv θˈaʊzəndz ʌv tˈaɪni tˈiːθ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "THOUSANDS?! I have ZERO teeth!", "phonemes": "θˈaʊzəndz?! aɪ hæv zˈiɹoʊ tˈiːθ!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "gizmo", "caption": "Fine. But NOBODY dresses up as POOP.", "phonemes": "fˈaɪn. bˌʌt nˈoʊbɑːdi dɹˈɛsᵻz ˈʌp æz pˈuːp.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Baby SWALLOWTAIL caterpillars look like BIRD POOP!", "phonemes": "bˈeɪbi swˈɑːloʊtˌeɪl kˈæɾɚpˌɪlɚz lˈʊk laɪk bˈɜːd pˈuːp!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "So birds DON'T want to eat them. GENIUS!", "phonemes": "sˌoʊ bˈɜːdz dˈoʊnt wˈɑːnt tʊ ˈiːt ðɛm. ʤˈiːniəs!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Foot ears... snail teeth... poop costume... ERROR.", "phonemes": "fˈʊt ˈɪɹz... snˈeɪl tˈiːθ... pˈuːp kˈɑːstuːm... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo heard NOTHING... with his FEET.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ hˈɜːd nˈʌθɪŋ... wɪð hɪz fˈiːt.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
