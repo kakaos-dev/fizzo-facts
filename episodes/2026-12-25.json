@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-25",
+  "title": "This Shrimp Shoots BUBBLES With Its CLAW?! 🦐 #shorts",
+  "cover": "This shrimp shoots BUBBLES with its CLAW?!",
+  "description": "Gizmo Jr. says he's the loudest robot ever… a tiny shrimp disagrees. 🤖\nFizzo brought three Christmas Day facts that sound fake but are 100% true. ⚡🎄\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #christmas #reindeer #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "pistol shrimp",
+    "snapping shrimp",
+    "reindeer",
+    "christmas",
+    "fulmar",
+    "seabird",
+    "animals"
+  ],
+  "facts_checked": [
+    "Snapping (pistol) shrimp snap their big claw so fast that it shoots out a bubble; when the bubble collapses (cavitation) it makes a loud snap and a shock wave that can stun or kill small prey, and it gives off a brief, very faint flash of light (UT Marine Science Institute, Science and the Sea, 2006; UC Berkeley Understanding Evolution; Scientific American; Nature, 2001). The video only says it pops loudly and stuns fish; no speed or temperature numbers are used.",
+    "Most adult male reindeer shed their antlers in late fall/early winter after the mating season, while (pregnant) females keep theirs through the winter until their calves are born in spring, so antlered reindeer at Christmas are probably females (FDA Animal Health Literacy, 2023; Live Science, 2017; KSDK Verify). Castrated males can also keep antlers and non-pregnant females may shed theirs, so the video says 'most' and 'probably'.",
+    "Northern fulmars (seabirds) defend themselves by spitting/squirting a smelly stomach oil at predators, and chicks do it too (BirdLife International, 2022, including a video of a chick spraying oil; PBS NOVA, 2016). Range figures differ between sources (about 1.8 m vs 3 m), so no number is used; the video does not mention chicks."
+  ],
+  "beats": [
+    {
+      "speaker": "gizmo",
+      "caption": "Merry Christmas! I'm the LOUDEST robot EVER!",
+      "phonemes": "mˈɛɹi kɹˈɪsməs! aɪm ðə lˈaʊdəst ɹˈoʊbɑːt ˈɛvɚ!",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "idle"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "This tiny SHRIMP shoots BUBBLES with its CLAW!",
+      "phonemes": "ðɪs tˈaɪni ʃɹˈɪmp ʃˈuːts bˈʌbəlz wɪð ɪts klˈɔː!",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "talk"
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "A BUBBLE BLASTER?! No WAY!",
+      "phonemes": "ə bˈʌbəl blˈæstɚ?! nˈoʊ wˈeɪ!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "idle",
+      "flash": true
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "It POPS so loud it STUNS little fish!",
+      "phonemes": "ɪt pˈɑːps sˌoʊ lˈaʊd ɪt stˈʌnz lˈɪɾəl fˈɪʃ!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "laugh"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "Next. Most BOY reindeer lose their ANTLERS by Christmas!",
+      "phonemes": "nˈɛkst. mˈoʊst bˈɔɪ ɹˈeɪndɪɹ lˈuːz ðɛɹ ˈæntlɚz baɪ kɹˈɪsməs!",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "talk"
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "So Santa's reindeer are probably GIRLS?!",
+      "phonemes": "sˌoʊ sˈæntəz ɹˈeɪndɪɹ ɑːɹ pɹˈɑːbəbli ɡˈɜːlz?!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "happy",
+      "flash": true
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "Fine. But NO bird fights with VOMIT. Gross!",
+      "phonemes": "fˈaɪn. bˌʌt nˈoʊ bˈɜːd fˈaɪts wɪð vˈɑːmɪt. ɡɹˈoʊs!",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "idle"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "FULMAR birds squirt STINKY stomach oil at enemies!",
+      "phonemes": "fˈʊlmɚ bˈɜːdz skwˈɜːt stˈɪŋki stˈʌmək ˈɔɪl æt ˈɛnəmiz!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "laugh"
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "Bubble blaster... girl reindeer... bird barf... ERROR.",
+      "phonemes": "bˈʌbəl blˈæstɚ... ɡˈɜːl ɹˈeɪndɪɹ... bˈɜːd bˈɑːɹf... ˈɛɹɚ.",
+      "gizmo_mood": "glitch",
+      "fizzo_mood": "laugh",
+      "flash": true
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "Which one got YOU? COMMENT below!",
+      "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!",
+      "gizmo_mood": "glitch",
+      "fizzo_mood": "happy"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "FOLLOW for more! Gizmo's not loud... just LOUDLY wrong.",
+      "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊz nˈɑːt lˈaʊd... ʤˈʌst lˈaʊdli ɹˈɔːŋ.",
+      "gizmo_mood": "glitch",
+      "fizzo_mood": "happy"
+    }
+  ]
+}
