@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-26",
+  "title": "Butterflies DRINK Turtle TEARS?! 🦋 #shorts",
+  "cover": "Butterflies DRINK turtle TEARS?!",
+  "description": "Gizmo Jr. says nature can't surprise him… a butterfly, a lobster and a goat disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #butterfly #lobster #goat #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "butterflies",
+    "turtle tears",
+    "lobster",
+    "goat",
+    "goat eyes",
+    "animals"
+  ],
+  "facts_checked": [
+    "In the Amazon, butterflies (about eight species, per the researchers) and bees drink tears straight from the eyes of river turtles (likely yellow-spotted sideneck turtles, Podocnemis unifilis) to get sodium (salt), which is scarce in their rainforest diet; the expert calls it commensalism: the turtle is not really affected (Live Science, 2013 and 2018; Gizmodo; Grist). The video says the turtle 'just waits' and gives no numbers.",
+    "Lobsters release urine from openings (nephropores) at the base of their large antennae, on the head, and use the pheromone-rich pee to send chemical signals to other lobsters, e.g. about readiness to mate and dominance after fights (Snopes, 2022, quoting Oceana's 'specialized nozzles on her face'; Indiana Public Media A Moment of Science, 2019, on crustaceans). The stream length is not used.",
+    "Goats (and other grazers such as sheep and horses) have horizontal, rectangular pupils that help them spot predators to the sides, and when they bend their heads down to graze their eyes rotate so the pupils stay parallel to the ground (Banks et al., Science Advances, 7 Aug 2015, UC Berkeley and Durham University; Smithsonian Magazine, 2015)."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "Nature? BORING. Nothing can SURPRISE me!", "phonemes": "nˈeɪʧɚ? bˈɔːɹɪŋ. nˈʌθɪŋ kæn sɚpɹˈaɪz mˈiː!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Some BUTTERFLIES drink TURTLE tears!", "phonemes": "sˌʌm bˈʌɾɚflaɪz dɹˈɪŋk tˈɜːɾəl tˈɪɹz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "TEAR juice?! For a SNACK?!", "phonemes": "tˈɪɹ ʤˈuːs?! fɔːɹ ə snˈæk?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "They want the SALT. The turtle just WAITS!", "phonemes": "ðeɪ wˈɑːnt ðə sˈɔːlt. ðə tˈɜːɾəl ʤˈʌst wˈeɪts!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. LOBSTERS pee out of their FACES!", "phonemes": "nˈɛkst. lˈɑːbstɚz pˈiː ˈaʊt ʌv ðɛɹ fˈeɪsᵻz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "FACE PEE?! That's DISGUSTING!", "phonemes": "fˈeɪs pˈiː?! ðæts dɪsɡˈʌstɪŋ!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "They use it to send MESSAGES to other lobsters!", "phonemes": "ðeɪ jˈuːz ɪt tə sˈɛnd mˈɛsᵻʤᵻz tʊ ˈʌðɚ lˈɑːbstɚz!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Fine. But GOAT eyes are totally NORMAL.", "phonemes": "fˈaɪn. bˌʌt ɡˈoʊt ˈaɪz ɑːɹ tˈoʊɾəli nˈɔːɹməl.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Goats have RECTANGLE pupils that stay LEVEL with the ground!", "phonemes": "ɡˈoʊts hæv ɹˈɛktæŋɡəl pjˈuːpəlz ðæt stˈeɪ lˈɛvəl wɪð ðə ɡɹˈaʊnd!", "gizmo_mood": "shock", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Tear snacks... face pee... box eyes... ERROR.", "phonemes": "tˈɪɹ snˈæks... fˈeɪs pˈiː... bˈɑːks ˈaɪz... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo needs a tissue... and a REBOOT.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ nˈiːdz ə tˈɪʃuː... ænd ə ɹˈiːbuːt.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
