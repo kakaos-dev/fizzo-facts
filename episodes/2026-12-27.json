@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-27",
+  "title": "Giraffes Have PURPLE Tongues?! 🦒 #shorts",
+  "cover": "Giraffes have PURPLE TONGUES?!",
+  "description": "Gizmo Jr. says he knows everything about animals… a giraffe, an owl and a jellyfish disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #giraffe #owl #jellyfish #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "giraffe",
+    "giraffe tongue",
+    "owl",
+    "owl pellets",
+    "jellyfish",
+    "animals"
+  ],
+  "facts_checked": [
+    "Giraffe tongues are dark purple, bluish or almost black because of melanin pigment; the leading theory is that it protects the tongue from sunburn (UV) during long hours of feeding, but this is not proven, and the okapi has a dark tongue too (Giraffe Conservation Foundation; WSU Ask Dr. Universe, 2026; BBC Science Focus). The video says scientists 'think' it works like sunscreen and gives no length.",
+    "Owls often swallow prey whole or in large pieces but cannot digest the fur, bones, teeth or feathers, so they spit up (regurgitate) the leftovers as a compact pellet, typically about one a day; owl pellets are widely taken apart in school classes (Cornell Lab All About Birds; Audubon/BirdNote; Audubon on pellets for education). Other birds such as hawks and herons cast pellets too.",
+    "Jellyfish have no brain, no heart and no bones (and no blood); instead they have a simple nerve net (NOAA Ocean Service, 2026; Natural History Museum London; PBS Nature, 2018). The video does not say they have no nerves."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "Animals? I know EVERYTHING about them!", "phonemes": "ˈænəməlz? ˈaɪ nˈoʊ ˈɛvɹiθˌɪŋ əbˈaʊt ðˌɛm!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Giraffes have PURPLE tongues!", "phonemes": "ʤɚɹˈæfs hæv pˈɜːɹpəl tˈʌŋz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "PURPLE?! Did it eat a CRAYON?!", "phonemes": "pˈɜːɹpəl?! dˈɪd ɪt ˈiːt ə kɹˈeɪɑːn?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "Nope! Scientists think it works like SUNSCREEN!", "phonemes": "nˈoʊp! sˈaɪəntɪsts θˈɪŋk ɪt wˈɜːks lˈaɪk sˈʌnskɹiːn!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. OWLS spit up balls of BONES and FUR!", "phonemes": "nˈɛkst. ˈaʊlz spˈɪt ˈʌp bˈɔːlz ʌv bˈoʊnz ænd fˈɜːɹ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Owl BARF?! That's GROSS!", "phonemes": "ˈaʊl bˈɑːɹf?! ðæts ɡɹˈoʊs!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Some classes even take them APART!", "phonemes": "sˌʌm klˈæsᵻz ˈiːvən tˈeɪk ðˌɛm əpˈɑːɹt!", "gizmo_mood": "shock", "fizzo_mood": "happy"},
+    {"speaker": "gizmo", "caption": "Fine. But EVERY animal has a BRAIN.", "phonemes": "fˈaɪn. bˌʌt ˈɛvɹi ˈænəməl hæz ə bɹˈeɪn.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "JELLYFISH have no brain, no heart and no BONES!", "phonemes": "ʤˈɛlifˌɪʃ hæv nˈoʊ bɹˈeɪn, nˈoʊ hˈɑːɹt ænd nˈoʊ bˈoʊnz!", "gizmo_mood": "shock", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Purple tongues... owl barf... no brain... ERROR.", "phonemes": "pˈɜːɹpəl tˈʌŋz... ˈaʊl bˈɑːɹf... nˈoʊ bɹˈeɪn... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo's brain is just a PROPELLER.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊz bɹˈeɪn ɪz ʤˈʌst ə pɹəpˈɛlɚ.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
