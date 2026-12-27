@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-28",
+  "title": "Octopuses Have BLUE Blood?! 🐙 #shorts",
+  "cover": "Octopuses have BLUE BLOOD?!",
+  "description": "Gizmo Jr. says he knows everything about animals… an octopus, a penguin and a ladybug disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #octopus #penguin #ladybug #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "octopus",
+    "blue blood",
+    "penguin",
+    "penguin knees",
+    "ladybug",
+    "animals"
+  ],
+  "facts_checked": [
+    "Octopuses have blue blood because they carry oxygen with hemocyanin, a copper-based protein, instead of iron-based hemoglobin (National Geographic, 2015; Scientific American Octopus Chronicles blog; McGill Office for Science and Society, 2018). NatGeo says 'several species', so the video gives no species or numbers. (An earlier episode used the octopus's three hearts; blue blood is a new fact.)",
+    "Penguins do have knees: the leg has a femur, knee, tibia and fibula, but the upper legs are hidden by their feathers, so the legs look very short (Wonderopolis 'Do penguins have knees?'). The video says the knees are hidden under the feathers.",
+    "Ladybugs (lady beetles) 'reflex bleed' when threatened: they leak some of their blood from the joints in their legs (the tibio-femoral, i.e. knee, joint); it contains defensive alkaloids that predators can smell and that taste bad (University of Michigan Animal Diversity Web/BioKIDS; CU Boulder A&S Magazine, Jeff Mitton, 2020; NPR Short Wave, 2020). Sources do not agree it is yellow in every species, so the video says 'stinky, yucky goo' and no colour."
+  ],
+  "beats": [
+    {
+      "speaker": "gizmo",
+      "caption": "Animals? I am a TOTAL animal genius!",
+      "phonemes": "ˈænəməlz? ˈaɪ æm ə tˈoʊɾəl ˈænəməl ʤˈiːniəs!",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "idle"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "Octopuses have BLUE blood!",
+      "phonemes": "ˈɑːktəpʊsᵻz hæv blˈuː blˈʌd!",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "talk"
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "BLUE?! Like a SMOOTHIE?!",
+      "phonemes": "blˈuː?! lˈaɪk ə smˈuːði?!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "idle",
+      "flash": true
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "Nope! Their blood uses COPPER, not iron!",
+      "phonemes": "nˈoʊp! ðɛɹ blˈʌd jˈuːzᵻz kˈɑːpɚ, nˈɑːt ˈaɪɚn!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "laugh"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "Next. PENGUINS hide their KNEES under their FEATHERS!",
+      "phonemes": "nˈɛkst. pˈɛŋɡwɪnz hˈaɪd ðɛɹ nˈiːz ˈʌndɚ ðɛɹ fˈɛðɚz!",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "talk"
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "Secret KNEES?! Penguins wear PANTS?!",
+      "phonemes": "sˈiːkɹᵻt nˈiːz?! pˈɛŋɡwɪnz wˈɛɹ pˈænts?!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "laugh",
+      "flash": true
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "Fine. But LADYBUGS are just CUTE.",
+      "phonemes": "fˈaɪn. bˌʌt lˈeɪdibˌʌɡz ɑːɹ ʤˈʌst kjˈuːt.",
+      "gizmo_mood": "smug",
+      "fizzo_mood": "idle"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "Scared ladybugs leak STINKY goo from their KNEES!",
+      "phonemes": "skˈɛɹd lˈeɪdibˌʌɡz lˈiːk stˈɪŋki ɡˈuː fɹʌm ðɛɹ nˈiːz!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "talk"
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "KNEE goo?! That's so GROSS!",
+      "phonemes": "nˈiː ɡˈuː?! ðæts sˈoʊ ɡɹˈoʊs!",
+      "gizmo_mood": "shock",
+      "fizzo_mood": "laugh",
+      "flash": true
+    },
+    {
+      "speaker": "gizmo",
+      "caption": "Blue blood... secret knees... knee goo... ERROR.",
+      "phonemes": "blˈuː blˈʌd... sˈiːkɹᵻt nˈiːz... nˈiː ɡˈuː... ˈɛɹɚ.",
+      "gizmo_mood": "glitch",
+      "fizzo_mood": "laugh",
+      "flash": true
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "Which one got YOU? COMMENT below!",
+      "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!",
+      "gizmo_mood": "glitch",
+      "fizzo_mood": "happy"
+    },
+    {
+      "speaker": "fizzo",
+      "caption": "FOLLOW for more! Gizmo's knees are made of SPRINGS.",
+      "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊz nˈiːz ɑːɹ mˈeɪd ʌv spɹˈɪŋz.",
+      "gizmo_mood": "glitch",
+      "fizzo_mood": "happy"
+    }
+  ]
+}
