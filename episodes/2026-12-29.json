@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-29",
+  "title": "Rats LAUGH When You Tickle Them?! 🐀 #shorts",
+  "cover": "Rats LAUGH when you TICKLE them?!",
+  "description": "Gizmo Jr. says he knows every animal fact… a rat, a mole and a vulture disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #rats #starnosedmole #vulture #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "rats",
+    "rats laugh",
+    "tickling",
+    "star-nosed mole",
+    "vulture",
+    "animals"
+  ],
+  "facts_checked": [
+    "Rats make laughter-like, high-pitched ultrasonic chirps (about 50 kHz, above the range of human hearing) when tickled, and tickled rats seek out more contact, even the hands that tickled them (Panksepp's work, Scientific American, 2012; Ishiyama & Brecht, Science, 2016, via National Geographic and NPR, 10 Nov 2016). Scientists say it does not mean rats have a 'sense of humor', so the video says they 'giggle' but makes no humor claim and gives no numbers.",
+    "Star-nosed moles can smell underwater: they blow air bubbles onto objects or scent trails and suck them back into their nostrils (Kenneth Catania, Nature, Dec 2006; Vanderbilt University news, 2006; National Geographic, 2008). The water shrew does it too, so the video does not say the mole is the only one.",
+    "Turkey vultures defend themselves by throwing up (vomiting) on predators or anyone who gets too close, then fly away; some sources add it lightens them for take-off (Missouri Department of Conservation, 2023; Arizona-Sonora Desert Museum; University of Minnesota Raptor Center Kids Corner, 2025; Live Science). The video gives no distance and does not mention acid or weight."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "Animal facts? I know them ALL. Bring it!", "phonemes": "ˈænəməl fˈækts? ˈaɪ nˈoʊ ðˌɛm ˈɔːl. bɹˈɪŋ ɪt!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Rats LAUGH when you TICKLE them!", "phonemes": "ɹˈæts lˈæf wˌɛn jˌuː tˈɪkəl ðˌɛm!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Rats?! LAUGHING?! Hee hee?!", "phonemes": "ɹˈæts?! lˈæfɪŋ?! hˈiː hˈiː?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "Their giggles are too HIGH for us to hear!", "phonemes": "ðɛɹ ɡˈɪɡəlz ɑːɹ tˈuː hˈaɪ fɔːɹ ˌʌs tə hˈɪɹ!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. Star-nosed MOLES sniff underwater with BUBBLES!", "phonemes": "nˈɛkst. stˈɑːɹ nˈoʊzd mˈoʊlz snˈɪf ˌʌndɚwˈɔːɾɚ wɪð bˈʌbəlz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Bubble SNIFFING?! In the WATER?!", "phonemes": "bˈʌbəl snˈɪfɪŋ?! ɪn ðə wˈɔːɾɚ?!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "gizmo", "caption": "Fine. But VULTURES are just big, cool birds.", "phonemes": "fˈaɪn. bˌʌt vˈʌlʧɚz ɑːɹ ʤˈʌst bˈɪɡ, kˈuːl bˈɜːdz.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "Scared vultures THROW UP on their enemies!", "phonemes": "skˈɛɹd vˈʌlʧɚz θɹˈoʊ ˈʌp ɑːn ðɛɹ ˈɛnəmiz!", "gizmo_mood": "shock", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Barf ATTACK?! That's so GROSS!", "phonemes": "bˈɑːɹf ətˈæk?! ðæts sˈoʊ ɡɹˈoʊs!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "gizmo", "caption": "Laughing rats... bubble noses... barf... ERROR.", "phonemes": "lˈæfɪŋ ɹˈæts... bˈʌbəl nˈoʊzᵻz... bˈɑːɹf... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo only laughs in BEEPS.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ ˈoʊnli lˈæfs ɪn bˈiːps.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
