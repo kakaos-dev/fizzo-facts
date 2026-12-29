@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-30",
+  "title": "Cows Have BEST FRIENDS?! 🐄 #shorts",
+  "cover": "COWS have BEST FRIENDS?!",
+  "description": "Gizmo Jr. says animals can't surprise him… a cow, a crocodile and a very stinky bird disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #cows #crocodile #hoatzin #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "cows",
+    "cows have best friends",
+    "crocodile",
+    "crocodile tongue",
+    "hoatzin",
+    "stinkbird",
+    "animals"
+  ],
+  "facts_checked": [
+    "Dairy cows form preferred partnerships ('best friends'): in a University of Northampton study led by Krista McLennan (Holstein-Friesian herd), cows were calmer, with lower heart rates and less agitation, when isolated together with their preferred partner than with a non-preferred cow (Interesting Engineering, 11 Oct 2019; A-Z Animals via AOL, 2025). The video says only that they are calmer with their bestie; no numbers.",
+    "Crocodiles cannot stick their tongues out: the tongue is held to the floor of the mouth by a membrane (IFLScience, 1 Nov 2024; Biology Insights, 2025). Alligators have a bit more tongue mobility, so the video says crocodiles only.",
+    "The hoatzin ('stinkbird') of the Amazon eats mostly leaves and ferments them in a big crop like a cow's stomach, which gives it a manure-like smell (Live Science; Audubon magazine, 2015). Its chicks also have claws on their wings. The video says it smells like cow poop and gives no numbers."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "I'm the SMARTEST. Animals can't surprise ME!", "phonemes": "ˈaɪm ðə smˈɑːɹɾəst. ˈænəməlz kˈænt sɚpɹˈaɪz mˈiː!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "COWS have BEST FRIENDS!", "phonemes": "kˈaʊz hæv bˈɛst fɹˈɛndz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Cow BFFs?! MOO-tual friends?!", "phonemes": "kˈaʊ bˌiːˌɛfˈɛfs?! mˈuːʧuːəl fɹˈɛndz?!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "They're CALMER when their BESTIE is near!", "phonemes": "ðɛɹ kˈɑːmɚ wˌɛn ðɛɹ bˈɛsti ɪz nˈɪɹ!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "fizzo", "caption": "Next. CROCODILES can't stick out their TONGUES!", "phonemes": "nˈɛkst. kɹˈɑːkədaɪlz kˈænt stˈɪk ˈaʊt ðɛɹ tˈʌŋz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "No tongue tricks?! Not even a BLEH?!", "phonemes": "nˈoʊ tˈʌŋ tɹˈɪks?! nˈɑːt ˈiːvən ə blˈɛ?!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "gizmo", "caption": "Fine. But a BIRD can't surprise me.", "phonemes": "fˈaɪn. bˌʌt ə bˈɜːd kˈænt sɚpɹˈaɪz mˈiː.", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "The HOATZIN bird smells like COW POOP!", "phonemes": "ðə hoʊˈætsɪn bˈɜːd smˈɛlz lˈaɪk kˈaʊ pˈuːp!", "gizmo_mood": "shock", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "A POOP-scented bird?! EWWW!", "phonemes": "ə pˈuːp sˈɛntᵻd bˈɜːd?! ˈiːuː!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "gizmo", "caption": "Cow besties... stuck tongues... stinky bird... ERROR.", "phonemes": "kˈaʊ bˈɛstiz... stˈʌk tˈʌŋz... stˈɪŋki bˈɜːd... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo's best friend is a TOASTER.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊz bˈɛst fɹˈɛnd ɪz ə tˈoʊstɚ.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
