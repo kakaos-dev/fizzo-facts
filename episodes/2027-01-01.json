@@ -1,0 +1,40 @@
+{
+  "id": "2027-01-01",
+  "title": "Squid Brains Are Shaped Like DONUTS?! 🍩 #shorts",
+  "cover": "SQUID brains are shaped like DONUTS?!",
+  "description": "Gizmo Jr. says his brain is the most perfect shape… a squid, a dolphin and a wombat disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #squid #dolphins #wombat #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "squid",
+    "squid brain donut",
+    "dolphins",
+    "dolphin names",
+    "signature whistle",
+    "wombat",
+    "wombat pouch backwards",
+    "animals"
+  ],
+  "facts_checked": [
+    "A squid's brain is doughnut-shaped and surrounds the oesophagus (food tube), which passes through the hole in the middle on its way from the beak to the stomach (Te Papa, 'Organs of the colossal squid'; Science in School, 2023, 'Squid dissection': 'a squid's brain is donut shaped, so that the oesophagus can pass through it'). The video says the food tube goes through the hole.",
+    "Bottlenose dolphins each develop their own unique 'signature whistle'; in a 2013 PNAS study of wild dolphins off Scotland (Stephanie King, Vincent Janik), dolphins called back when they heard their own whistle copied, which the researchers see as evidence the whistles work like names (National Geographic, 2013; NPR, 2013). Co-author Peter Tyack hedges on full 'naming', so the video says whistles 'work like names'.",
+    "A wombat mother's pouch faces backwards, opening toward her rear rather than her head like a kangaroo's, which keeps dirt out of the pouch when she digs (PBS Nature wombat fact sheet, 2021; CSIRO '10 things about wombats', 2022, which says 'likely an adaptation'). Earlier episodes used wombat cube poop; this is a different fact."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "Brains? MINE is the most PERFECT shape!", "phonemes": "bɹˈeɪnz? mˈaɪn ɪz ðə mˈoʊst pˈɜːfɪkt ʃˈeɪp!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "A SQUID'S brain is shaped like a DONUT!", "phonemes": "ə skwˈɪdz bɹˈeɪn ɪz ʃˈeɪpt lˈaɪk ə dˈoʊnʌt!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "A brain DONUT?! NO WAY!", "phonemes": "ə bɹˈeɪn dˈoʊnʌt?! nˈoʊ wˈeɪ!", "gizmo_mood": "shock", "fizzo_mood": "idle", "flash": true},
+    {"speaker": "fizzo", "caption": "And its FOOD tube goes through the HOLE!", "phonemes": "ænd ɪts fˈud tˈuːb ɡˈoʊz θɹuː ðə hˈoʊl!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "It eats THROUGH its BRAIN?! GROSS!", "phonemes": "ɪt ˈiːts θɹˈuː ɪts bɹˈeɪn?! ɡɹˈoʊs!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Next. DOLPHINS have whistles that work like NAMES!", "phonemes": "nˈɛkst. dˈɑːlfɪnz hæv wˈɪsəlz ðæt wˈɜːk lˈaɪk nˈeɪmz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Hello, my NAME is... WHEEE?!", "phonemes": "həlˈoʊ, maɪ nˈeɪm ɪz... wˈiː?!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Last one! A WOMBAT'S pouch faces BACKWARDS!", "phonemes": "lˈæst wˈʌn! ə wˈɑːmbæts pˈaʊʧ fˈeɪsᵻz bˈækwɚdz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "fizzo", "caption": "So DIRT stays OUT when mom DIGS!", "phonemes": "sˌoʊ dˈɜːt stˈeɪz ˈaʊt wɛn mˈɑːm dˈɪɡz!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Donut brains... whistle names... ERROR.", "phonemes": "dˈoʊnʌt bɹˈeɪnz... wˈɪsəl nˈeɪmz... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo's brain is a DONUT too.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊz bɹˈeɪn ɪz ə dˈoʊnʌt tˈuː.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
