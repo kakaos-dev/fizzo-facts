@@ -1,0 +1,39 @@
+{
+  "id": "2027-01-02",
+  "title": "Cheetahs Can't ROAR... They CHIRP?! 🐆 #shorts",
+  "cover": "CHEETAHS can't roar... they CHIRP?!",
+  "description": "Gizmo Jr. says he has the loudest roar… a cheetah, a cuttlefish and a bird disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #cheetah #cuttlefish #birds #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "cheetah",
+    "cheetah chirp",
+    "cheetahs can't roar",
+    "cuttlefish",
+    "cuttlefish eyes",
+    "w shaped pupils",
+    "bird poop",
+    "animals"
+  ],
+  "facts_checked": [
+    "Cheetahs cannot roar: they belong to the 'purring cats' and instead purr and chirp (chirps are used e.g. between a mother and her cubs) (SeaWorld 'Cheetah communication'; Cleveland Zoological Society 'Ask the expert', 2023: 'Cheetahs can purr but not roar!'; Panthera, which lists only lions, tigers, leopards and jaguars as roaring cats). Sources checked do not say 'meow' or 'like birds', so the video only says they chirp and purr.",
+    "Cuttlefish have W-shaped pupils (in bright light; they open to a rounder shape in the dark) (Live Science, 'Why do animals have different pupil shapes?'; IFLScience; Wikipedia 'Cuttlefish'). Why the shape evolved is still debated, so the video gives no reason.",
+    "Birds have a single opening (the cloaca) for waste and release their pee and poop together; the white paste in bird droppings is their 'pee' (Natural History Museum London, 'Do birds pee?'; Live Science, 'Do birds pee?'). Ostriches release them separately, and a 2020 study questions whether the white part is uric acid, so the video just says the white part is pee and does not mention uric acid."
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "Big cats ROAR. But I roar the LOUDEST!", "phonemes": "bˈɪɡ kˈæts ɹˈɔːɹ. bˌʌt ˈaɪ ɹˈɔːɹ ðə lˈaʊdᵻst!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "CHEETAHS can't roar. They CHIRP and PURR!", "phonemes": "ʧˈiːɾəz kˈænt ɹˈɔːɹ. ðeɪ ʧˈɜːp ænd pˈɜːɹ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "A big cat that goes CHIRP?! NO WAY!", "phonemes": "ə bˈɪɡ kˈæt ðæt ɡˈoʊz ʧˈɜːp?! nˈoʊ wˈeɪ!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Next. CUTTLEFISH have W-SHAPED pupils!", "phonemes": "nˈɛkst. kˈʌɾəlfɪʃ hæv dˈʌbəljuː ʃˈeɪpt pjˈuːpəlz!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Eyes shaped like a LETTER?!", "phonemes": "ˈaɪz ʃˈeɪpt lˈaɪk ə lˈɛɾɚ?!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Last one! The WHITE part of bird poop is PEE!", "phonemes": "lˈæst wˈʌn! ðə wˈaɪt pˈɑːɹt əv bˈɜːd pˈuːp ɪz pˈiː!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "fizzo", "caption": "Birds pee and poop out of ONE hole!", "phonemes": "bˈɜːdz pˈiː ænd pˈuːp ˈaʊt əv wˈʌn hˈoʊl!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "Bird PEE?! On my SHINY head?!", "phonemes": "bˈɜːd pˈiː?! ˈɑːn maɪ ʃˈaɪni hˈɛd?!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "gizmo", "caption": "Chirping cats... W eyes... ERROR.", "phonemes": "ʧˈɜːpɪŋ kˈæts... dˈʌbəljuː ˈaɪz... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo just CHIRPED.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ ʤˈʌst ʧˈɜːpt.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
