@@ -1,0 +1,40 @@
+{
+  "id": "2027-01-03",
+  "title": "Flamingos Eat UPSIDE DOWN?! 🦩 #shorts",
+  "cover": "FLAMINGOS eat UPSIDE DOWN?!",
+  "description": "Gizmo Jr. says he has the best table manners… a flamingo, a parrotfish and a shark disagree. 🤖\nFizzo brought three facts that sound fake but are 100% true. ⚡\n\nWhich one got you? Comment below! 👇\nFollow for a new mind-blowing fact every day!\n\n#facts #funfacts #didyouknow #animals #flamingo #parrotfish #sharks #shorts",
+  "tags": [
+    "fun facts",
+    "did you know",
+    "robot",
+    "animation",
+    "shorts",
+    "flamingo",
+    "flamingos eat upside down",
+    "filter feeding",
+    "parrotfish",
+    "parrotfish slime cocoon",
+    "sharks",
+    "sharks have no bones",
+    "animals"
+  ],
+  "facts_checked": [
+    "Flamingos are filter feeders that eat with their heads upside down: the bird puts its head upside down in the water with the bill pointed at its feet, sweeps it side to side and pumps water through comb-like plates on the bill edge that trap algae, seeds and tiny crustaceans such as brine shrimp (Smithsonian Magazine / National Zoo, '10 things you didn't know about flamingos', 2021; Stanford Birds essay 'Flamingo Feeding'). The video says they eat upside down and strain food from the water; no numbers. (An earlier episode used why flamingos are pink; this is a different fact.)",
+    "Some parrotfish species (e.g. daisy parrotfish, Chlorurus sordidus) cover themselves at night in a mucus cocoon made by glands near the gills, which is thought to work like a mosquito net against tiny blood-sucking parasites (gnathiid isopods); in a 2010 Great Barrier Reef study the parasites attacked far fewer cocooned fish (Smithsonian Ocean 'Parrotfish mucus cocoon'; National Geographic, Ed Yong, 2010; UT Marine Science Institute Science and the Sea, 2012). Not all species do it, so the video says 'some parrotfish' and 'slime sleeping bag'; no numbers. (An earlier episode used parrotfish poop as sand; this is a different fact.)",
+    "Sharks have no bones: their skeleton is made of cartilage, the same bendy stuff as in your ears and nose; some parts such as the vertebrae and jaws are strengthened by calcification, and the teeth are dentin, not bone (Hawaii DLNR 'Shark skeleton and buoyancy'; IFLScience, 2025; Scuba Diving / David Shiffman, 2019). The video says 'no bones' and 'bendy cartilage'. (An earlier episode said sharks are older than trees; this is a different fact.)"
+  ],
+  "beats": [
+    {"speaker": "gizmo", "caption": "I have the BEST table manners. Ever!", "phonemes": "ˈaɪ hæv ðə bˈɛst tˈeɪbəl mˈænɚz. ˈɛvɚ!", "gizmo_mood": "smug", "fizzo_mood": "idle"},
+    {"speaker": "fizzo", "caption": "FLAMINGOS eat with their heads UPSIDE DOWN!", "phonemes": "fləmˈɪŋɡoʊz ˈiːt wɪð ðɛɹ hˈɛdz ˈʌpsaɪd dˈaʊn!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "fizzo", "caption": "Their beak STRAINS tiny food from the water!", "phonemes": "ðɛɹ bˈiːk stɹˈeɪnz tˈaɪni fˈuːd fɹʌm ðə wˈɔːɾɚ!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Eating UPSIDE DOWN?! NO WAY!", "phonemes": "ˈiːɾɪŋ ˈʌpsaɪd dˈaʊn?! nˈoʊ wˈeɪ!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Next. Some PARROTFISH sleep in SLIME!", "phonemes": "nˈɛkst. sˌʌm pˈæɹətfɪʃ slˈiːp ɪn slˈaɪm!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "fizzo", "caption": "They make a SLIME SLEEPING BAG every night!", "phonemes": "ðeɪ mˈeɪk ə slˈaɪm slˈiːpɪŋ bˈæɡ ˈɛvɹi nˈaɪt!", "gizmo_mood": "shock", "fizzo_mood": "laugh"},
+    {"speaker": "gizmo", "caption": "A SLIME blanket?! GROSS! I want one!", "phonemes": "ə slˈaɪm blˈæŋkɪt?! ɡɹˈoʊs! ˈaɪ wˈɑːnt wˈʌn!", "gizmo_mood": "shock", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Last one! SHARKS have NO BONES at all!", "phonemes": "lˈæst wˈʌn! ʃˈɑːɹks hæv nˈoʊ bˈoʊnz æt ˈɔːl!", "gizmo_mood": "smug", "fizzo_mood": "talk"},
+    {"speaker": "fizzo", "caption": "Just BENDY cartilage, like your EARS!", "phonemes": "ʤˈʌst bˈɛndi kˈɑːɹɾəlɪʤ, lˈaɪk jʊɹ ˈɪɹz!", "gizmo_mood": "shock", "fizzo_mood": "talk"},
+    {"speaker": "gizmo", "caption": "Upside down... slime beds... ERROR.", "phonemes": "ˈʌpsaɪd dˈaʊn... slˈaɪm bˈɛdz... ˈɛɹɚ.", "gizmo_mood": "glitch", "fizzo_mood": "laugh", "flash": true},
+    {"speaker": "fizzo", "caption": "Which one got YOU? COMMENT below!", "phonemes": "wˈɪʧ wˈʌn ɡɑːt jˈuː? kˈɑːmɛnt bᵻlˈoʊ!", "gizmo_mood": "glitch", "fizzo_mood": "happy"},
+    {"speaker": "fizzo", "caption": "FOLLOW for more! Gizmo is eating UPSIDE DOWN.", "phonemes": "fˈɑːloʊ fɔːɹ mˈɔːɹ! ɡˈɪzmoʊ ɪz ˈiːɾɪŋ ˈʌpsaɪd dˈaʊn.", "gizmo_mood": "glitch", "fizzo_mood": "happy"}
+  ]
+}
